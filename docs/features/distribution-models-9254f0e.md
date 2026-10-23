@@ -20,10 +20,8 @@ More important are the filters, which allow to control the data flow, that is, w
 
 To fulfill these requirements two types of filters are available, instance and data scope filters:
 
--   **Object Selection Filters** : Object selection filters are used to control which records \(instances\) is to be replicated to a specific consumer \("downstream client"\).
-
--   **Data Scope Filters** : Data scope filters control the parts of the records that are to be replicated to a specific consumer \("downstream client"\).
-
+-   **Object Selection Filters**: Object selection filters are used to control which records \(instances\) is to be replicated to a specific consumer \("downstream client"\).
+-   **Data Scope Filters**: Data scope filters control the parts of the records that are to be replicated to a specific consumer \("downstream client"\).
 
 > ### Note:  
 > This implies directly that data providers \("upstream clients" of Master Data Integration\) will normally only have filters if data are strictly only for local use or outdated.

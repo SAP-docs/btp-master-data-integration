@@ -57,15 +57,10 @@ The size of a change token is limited to 36 characters.
 The allowed characters are:
 
 -   Lower-case letters `a` to `z` 
-
 -   Upper-case letters `A` to `Z` 
-
 -   Digits `0` to `9` 
-
 -   Dash `-` 
-
 -   Underscore `_` 
-
 
 Change tokens are chosen by clients and need to be unique per change request and client.
 
@@ -89,9 +84,9 @@ Clients that did not synchronize for 28 days will get an error response indicati
 
 ## Size of SOAP payload
 
-**Limit:** 10 MB
+**Limit:** 40 MB
 
-The size of incoming SOAP requests is limited to 10 megabytes.
+The size of incoming SOAP requests is limited to 40 megabytes.
 
 
 
@@ -106,4 +101,24 @@ SOAP distribution supports `equals` and `not equals` operators only for filterin
 **Limit \#2:** Once distributed always distributed
 
 SOAP based distribution follows the `once distributed always distributed` logic. This means if any object instance\(Business Partner\) is distributed to a destination based on a model, then any changes to the object instance or changes to the maintained filter criteria of that model will not have any impact in future distribution of the object instance.
+
+**Limit \#3:** Distribution triggered by data changes only
+
+SOAP-based distribution is initiated exclusively when a change or update occurs in the underlying data.
+
+
+
+<a name="loioe7ccdfa51ed3492bb8fb5adb7f97384b__number-of-field-and-node-level-extensions"/>
+
+## Number of Field and Node Level Extensions
+
+**Limit \#1:** 100 field level extensions per ODM object
+
+The number of field level extensions is limited to 100 per ODM object per ODM compatibility version.
+
+**Limit \#2:** 20 node level extensions per ODM object
+
+The number of node level extensions is limited to 20 per ODM object per ODM compatibility version.
+
+Once these limits are reached, MDI will reject the creation of new extensions.
 

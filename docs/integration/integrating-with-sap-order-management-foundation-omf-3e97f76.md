@@ -8,4 +8,3 @@ The setup instructions for the below master data are covered in the client-speci
 
 -   Business Partner
 
-

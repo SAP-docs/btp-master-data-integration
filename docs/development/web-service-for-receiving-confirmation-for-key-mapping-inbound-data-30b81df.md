@@ -2,7 +2,13 @@
 
 # Web Service for Receiving Confirmation for Key Mapping Inbound Data
 
-Technical name: `KeyMappingBulkReplicateConfirmation_In` .
+
+
+<a name="loio30b81dfa824645cfb90363613acc1f27__section_ov2_3n1_1gc"/>
+
+## Description
+
+Technical name: `KeyMappingBulkReplicateConfirmation_In`
 
 This service enables you to get the status of key mapping in the receiver client from the sender client. It is based on the SOAP protocol.
 

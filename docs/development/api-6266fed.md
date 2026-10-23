@@ -2,8 +2,8 @@
 
 # API
 
--   [public API catalog](https://api.sap.com/search?searchterm=*&tab=All&$filter=(Products:%5B%22SAP%20Master%20Data%20Integration%22%5D)) 
+-   [Public API Catalog](https://api.sap.com/package/sap-mdi-masterDataIntegration/rest) 
 
-
-Note, that the information available on the API Business Accelerator Hub is not tenant-specific. Custom extensions are not included in the API specifications.
+> ### Note:  
+> The information available on the API Business Accelerator Hub is not tenant-specific. Custom extensions are not included in the API specifications.
 

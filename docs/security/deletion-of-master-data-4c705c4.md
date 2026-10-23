@@ -2,13 +2,13 @@
 
 # Deletion of Master Data
 
-The main responsibility of SAP Master Data Integration is to enable applications to synchronize their master data. As master data potentially contains personal data, SAP Master Data Integration provides features that can be used by integrating applications or administrators to permanently delete data.
+The main responsibility of SAP Master Data Integration service is to enable applications to synchronize their master data. The synchronization of possibly sensitive data, such as personal data, must also include the permanent deletion of it. In SAP Master Data Integration this is realized by features, which can be integrating in applications or administrators.
 
-Master Data that gets deleted by using corresponding features is deleted permanently after 28 days. This is for both the deletion of a record and the deletion of an attribute of a record.
+Once the deletion of a data record is triggered, the record and all associated attributes are **permanently deleted at the latest after 28 days**.
 
-Consuming clients are informed about the deletion so that they can react accordingly. However, within the 28 days period, it might happen that the service distributes already deleted master data. This can happen if there are multiple changes occurring between two subsequent delta loads of a consuming client.
+A notification is sent to consuming clients when the deletion was triggered. However, the permanent deletion of the specific data record can occur before the end 28 days deletion period. This can happen if there are multiple changes occurring between two subsequent delta loads of a consuming client.
 
-Delta tokens expire after 28 days. Clients that did not synchronize for 28 days will get an error response indicating that the delta token is outdated. Those clients have to perform an initial load.
+Clients that did not synchronize for 28 days get an error response indicating that the delta token is outdated. Those clients have to perform an initial load such that the deletion is performed.
 
 
 
@@ -16,72 +16,57 @@ Delta tokens expire after 28 days. Clients that did not synchronize for 28 days 
 
 ## Disconnecting Clients: Deletion of Master Data Records
 
-Master data is not automatically deleted from SAP Master Data Integration at the time of disconnecting clients, provided there are still active Master Data Integration service instances. For more information on disconnecting clients, see [Disconnecting Applications](../initial-setup-and-administration/disconnecting-applications-d09d7b9.md).
+Master data is not automatically deleted from SAP Master Data Integration when a client is disconnected. If there are still active Master Data Integration service instances, the data is still available.
 
-To support data protection and privacy requirements \(in particular w.r.t. data deletion\), we recommend the following activities to be performed by customers before disconnecting a client:
+Therefore, we recommend you to complete the following steps before disconnecting a client:
 
--   Determine all master data in the overall client landscape, which potentially would not be required by other clients connected to the same Master Data Integration tenant. This data would not serve any business purpose after the previously mentioned client is off-boarded.
+-   Determine all master data in the overall client landscape that is not required by other clients connected to the same Master Data Integration tenant. This data does not serve any business purpose after the deleted client is off-boarded.
 
--   Customer should ensure deletion of such data when disconnecting the client.
+-   Ensure deletion of such data when disconnecting the client.
 
-    -   Deletion of master data can be initiated via client leveraging Master Data Integration.
+    -   Deletion of master data can be initiated by clients.
 
-    -   For business partner master data, deletion of records can only be initiated via S/4HANA client. For more information, refer to [Deletion of Business Partner in Master Data Integration](deletion-of-master-data-4c705c4.md#loio4c705c45b63946708a1d9dc26cfa9695__deletion-of-business-partner-in-master-data-integration).
+        For more information on disconnecting clients, see [Disconnecting Applications](../initial-setup-and-administration/disconnecting-applications-d09d7b9.md).
+
+    -   For business partner master data, refer to [Deletion of Business Partner in Master Data Integration](deletion-of-master-data-4c705c4.md#loio4c705c45b63946708a1d9dc26cfa9695__deleting-of-business-partner-in-sap-master-data-integration).
 
 
 
 
+<a name="loio4c705c45b63946708a1d9dc26cfa9695__deleting-of-master-data-records-in-sap-master-data-integration"/>
 
-<a name="loio4c705c45b63946708a1d9dc26cfa9695__deletion-of-master-data-records-in-master-data-integration"/>
+## Deleting of Master Data Records in SAP Master Data Integration
 
-## Deletion of Master Data Records in Master Data Integration
+The main responsibility of SAP Master Data Integration is to maintain a consistent state regarding master data across connected clients by distributing change events. Change events may contain personal data, therefore Master Data Integration also must guarantee that personal data is deleted. To balance between these requirements, the service applies a general deletion strategy.
 
-The main responsibility of SAP Master Data Integration is to maintain a consistent state with regards to master data across connected clients by distributing change events. Change events may contain personal data, therefore Master Data Integration also needs to guarantee that personal data gets deleted. In order to balance between these requirements, the service applies a general deletion strategy.
-
--   Deletion of master data records can be triggered by a client connected to Master Data Integration.
-
+-   Deletion of master data records can be triggered by clients connected to Master Data Integration.
 -   After successfully processing a delete request from a client, Master Data Integration informs all downstream clients that have access to this record about this deletion event.
-
 -   Each downstream client is expected to take care of deletion in local persistence upon receiving the corresponding event from Master Data Integration.
-
 -   Deletion events can only be retrieved by clients within 28 days after the deletion of a master data record.
 
 
 
+<a name="loio4c705c45b63946708a1d9dc26cfa9695__deleting-of-business-partner-in-sap-master-data-integration"/>
 
-<a name="loio4c705c45b63946708a1d9dc26cfa9695__deletion-of-business-partner-in-master-data-integration"/>
+## Deletion of Business Partner in SAP Master Data Integration
 
-## Deletion of Business Partner in Master Data Integration
+In SAP Master Data Integration, the deletion of a business partner record is a consequence of a request to block the record.Blocking means restricting access to data under the condition that processing of personal data is no longer required for its primary business purpose.This condition is called **end-of-purpose**.
 
-In SAP Master Data Integration, the deletion of a business partner record is a consequence of a request to block the record.
+-   For Business Partner master data type, deletion of records can only be initiated via SAP S/4HANA, SAP S/4HANA Cloud Public Edition or SAP S/4HANA Cloud Private Edition via EoP check and Block API calls. For more information, refer to:
 
-Blocking means restricting access to data under the condition that processing of personal data is no longer required for its primary business purpose. This condition is called "end of purpose".
+    -   [Blocking Master Data in SAP S/4HANA](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c9b5e9de6e674fb99fff88d72c352291/bf4e8b4b479c45a0a7dafa0960250986.html?locale=en-US&version=2023.003)
+    -   [Simplified Blocking and Deletion in SAP S/4HANA Cloud Public Edition](https://help.sap.com/docs/SAP_S4HANA_CLOUD/55a7cb346519450cb9e6d21c1ecd6ec1/4ebfaca493ed488796aadb2fe59023f4.html?locale=en-US&version=2502.500)
 
-SAP Master Data Integration leverages SAP Data Retention Manager service to check for end of purpose of business partners. Refer to [SAP Data Retention Manager](https://help.sap.com/docs/DATA_RETENTION_MANAGER/7b96239812444caf9dc36faa15292a2f/08ad7d7ecfc740518d060d57e3f3e7a1.html) for more information on business purposes and related terminology.
-
-SAP Master Data Integration only supports requests to block and check for end of purpose initiated by SAP S/4HANA clients.
-
-> ### Note:  
-> SAP Data Retention Manager can check end of purpose only for SAP-branded cloud applications.
-
-> ### Note:  
-> Refer to section "2.1. Deletion of Business Partner in Master Data Integration" in SAP Note [2954816](https://launchpad.support.sap.com/#/notes/2954816) to learn more about the restrictions to deletion of business partner records.
-
-
-
-<a name="loio4c705c45b63946708a1d9dc26cfa9695__related-information"/>
-
-## Related Information
-
-For more information, see [SAP Data Retention Manager](https://help.sap.com/viewer/product/DATA_RETENTION_MANAGER/SHIP/en-US).
+-   SAP Master Data Integration does not support unblocking of Business Partner.
+-   SAP Master Data Integration does not perform any business purpose validation in connected applications or business systems before responding to End of Purpose check and block requests.
 
 
 
 <a name="loio4c705c45b63946708a1d9dc26cfa9695__configuration-for-sap-s4hana"/>
 
-## Configuration for SAP S/4HANA
+## Configuration for SAP S/4HANA or SAP S/4HANA Cloud Private Edition
 
-To maintain ILM configuration for blocking and deletion in the SAP S/4HANA client, refer to [SAP Information Lifecycle Management](https://help.sap.com/viewer/7ce8e5dc89d7407e8baa9de7b775f31f/LATEST/en-US/7fe188e04fdd462e8ec330bb80efc389.html).
+To maintain the SAP Information Lifecycle Management service configuration for blocking and deletion in the SAP S/4HANA client, refer to [SAP Information Lifecycle Management](https://help.sap.com/viewer/7ce8e5dc89d7407e8baa9de7b775f31f/LATEST/en-US/7fe188e04fdd462e8ec330bb80efc389.html).
 
 
 
@@ -89,7 +74,7 @@ To maintain ILM configuration for blocking and deletion in the SAP S/4HANA clien
 
 ## SOA Manager Configuration for Blocking and End-of-Purpose Check Interfaces
 
-Once you complete the ILM configuration, you need to configure SOA Manager, which is required to send end of purpose check and block request to the SAP Master Data Integration tenant.
+Once you complete the SAP Information Lifecycle Management of purpose configuration, you need to configure SOA Manager, which is required to send end-of-purpose check and block request to the SAP Master Data Integration tenant.
 
 *Proxy Information for SOA Manager Configuration* 
 
@@ -135,7 +120,7 @@ ABABusinessPartnerEOPRemoteOut
 </td>
 <td valign="top">
 
-End of purpose check for business partner
+End-of-purpose check for business partner
 
 </td>
 </tr>
@@ -169,64 +154,62 @@ Block business partner
 
 ## Configuration Steps
 
-1.  **SOAManager** Open transaction.
+-   Open transaction **SOAManager**.
+-   On the **Service Administration** tab, choose **Web Service Configuration**.
+-   On the **Design Time Object Search** tab, select **Object Type** as **Consumer Proxy** from the dropdown and give the **Object Name** as **ABABusinessPartnerEOPRemoteOut**.
+-   In the **Define Logical Ports** screen, select **Manual Configuration** from the **Create** dropdown.
+-   Give a logical port name and description.
+-   In **Consumer Security**, select **Authentication Settings** as **User ID / Password** and give the SAP Master Data Integration ClientID as username and Client Secret as the password of your tenant.
+-   Provide the URL in this format: `<mdi_url>/businesspartner/v0/soap/BusinessPartnerResponseEOPRemoteIn?tenantId={subdomain_name}`.
 
-2.  **Service Administration** **Web Service Configuration** On thetab, choose.
-
-3.  **Design Time Object Search** **Object Type** **Consumer Proxy** **Object Name** **ABABusinessPartnerEOPRemoteOut** On thetab, selectasfrom the dropdown and giveas.
-
-4.  **Define Logical Ports** **Manual Configuration** **Create** In thescreen, selectfrom thedropdown.
-
-5.  Give logical port name and description.
-
-6.  **Consumer Security** **Authentication Settings** **User ID / Password** In, selectasand give the SAP Master Data Integration ClientID as username and Client Secret as password of your tenant.
-
-7.  `<mdi_url>/businesspartner/v0/soap/BusinessPartnerResponseEOPRemoteIn?tenantId={subdomain_name}` Provide the URL in this format:
-
-
-1.  In SOAP Protocol tab, select the following values:
-
-    -   Message ID Protocol: SAP Message ID
-
-    -   Data Transfer Scope: Basic Data Transfer
-
-    -   Transfer Protocol: Transfer via SOAP Header
-
-
-2.  **Finish** Choose.
-
-
-> ### Note:  
-> For the other interface, use the below table to configure the URL in the required format. It can be fetched from “uri” present in service keys of the service instance.
-
-> ### Note:  
-> The correctness of the configuration can be checked using “ping web service”. A 403 response indicates correct configuration.
+For the other interface, use the following table to configure the URL in the required format. It can be fetched from “uri” present in the service keys of the service instance.
 
 
 <table>
 <tr>
 <th valign="top">
 
-> Name
+Name
 
 </th>
 <th valign="top">
 
-> URL
+URL
 
 </th>
 </tr>
 <tr>
 <td valign="top">
 
-> ABABusinessPartnerEOPComplout
+ABABusinessPartnerEOPComplout
 
 </td>
 <td valign="top">
 
-> `<mdi_url>/businesspartner/v0/soap/BusinessPartnerEOPComplIn?tenantId={subdomain_name}` 
+`<mdi_url>/businesspartner/v0/soap/BusinessPartnerEOPComplIn?tenantId={subdomain_name}` 
 
 </td>
 </tr>
 </table>
+
+-   In the SOAP Protocol tab, select the following values:
+    -   Message ID Protocol: SAP Message ID
+    -   Data Transfer Scope: Basic Data Transfer
+    -   Transfer Protocol: Transfer via SOAP Header
+
+-   Choose **Finish**.
+
+> ### Note:  
+> Check the correctness of the configuration by using “ping Web service”. A 403 response indicates the correct configuration.
+
+
+
+<a name="loio4c705c45b63946708a1d9dc26cfa9695__section_xml_h3l_zfc"/>
+
+## Configuration for SAP S/4HANA Cloud Public Edition
+
+Refer to the following information:
+
+-   [ILM Data Destruction](https://help.sap.com/docs/SAP_S4HANA_CLOUD/f544846954f24b9183eddadcc41bdc3b/644c185374f5499096ef09a8791226da.html?locale=en-US&version=1905.500)
+-   [Set Up Business Partner, Customer and Supplier Blocking Integration \(SAP\_COM\_0091\)](https://help.sap.com/docs/s4hana-best-practices/setting-up-invoice-processing-with-sap-central-invoice-management-4n6/set-up-business-partner-customer-and-supplier-blocking-integration-sap-com-0091?locale=en-US&state=DRAFT&version=2508)
 

@@ -13,7 +13,7 @@ To disconnect an application, delete the corresponding service instance or subsc
 
 ## Deleting a Service Instance
 
-Navigate to the subaccount in the SAP BTP Cockpit and select **Services \> Instances and Subscriptions** . Select the relevant service instance and delete all existing service bindings. Once all service bindings are deleted, you will be able to delete the service instance. For more information, refer to [Deleting Service Instances](https://help.sap.com/docs/service-manager/sap-service-manager/deleting-service-instances) .
+Navigate to the subaccount in the SAP BTP Cockpit and select **Services \> Instances and Subscriptions** . Select the relevant service instance and delete all existing service bindings. Once all service bindings are deleted, you will be able to delete the service instance. For more information, refer to [Deleting Service Instances](https://help.sap.com/docs/service-manager/sap-service-manager/deleting-service-instances).
 
 If you have connected a SAP BTP application via a service instance and a destination, please review and potentially delete the corresponding destination pointing to the deleted service instance.
 
@@ -27,7 +27,7 @@ Before deleting a service instance or subscription, make sure to always deactiva
 
 An attempt to delete a service instance with an active distribution model will result in an error, asking you to deactivate it before deleting the instance.
 
-An attempt to delete the last service instance when no other subscriptions exist in the subaccount, will lead to an error, asking you to update the instance to confirm deletion. [Update the service instance](https://help.sap.com/docs/SERVICEMANAGEMENT/09cc82baadc542a688176dce601398de/002ae850a32244af85c8405fbcd7d9ab.html) with the field `enableTenantDeletion` set to `true` .
+An attempt to delete the last service instance when no other subscriptions exist in the subaccount, will lead to an error, asking you to update the instance to confirm deletion. [Update the service instance](https://help.sap.com/docs/SERVICEMANAGEMENT/09cc82baadc542a688176dce601398de/002ae850a32244af85c8405fbcd7d9ab.html) with the field `enableTenantDeletion` set to `true`.
 
-If the tenant of a subaccount has been deleted and a new client is created in the same subaccount, a new SAP Master Data Integration tenant will be created for that subaccount. For more information, see [Deleting Tenants](deleting-tenants-c53da25.md) .
+If the tenant of a subaccount has been deleted and a new client is created in the same subaccount, a new SAP Master Data Integration tenant will be created for that subaccount. For more information, see [Deleting Tenants](deleting-tenants-c53da25.md).
 

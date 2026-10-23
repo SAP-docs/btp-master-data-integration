@@ -2,25 +2,9 @@
 
 # Endpoints for SOAP Replication for Business Partners
 
-Basic Authentication and OAuth authentication are supported for the mentioned endpoints here. Refer to your service keys for the **clientid** and the **clientsecret** . In Basic Authentication: **username** is the **clientid** and **password** is the **clientsecret** from your service keys.
-
-> ### Note:  
-> If you are using Basic Authentication, the URL query parameter **tenandId** is needed. For example:
-> 
-> ```
-> https://one-mds.cfapps.<region>.hana.ondemand.com:443/businesspartner/v0/soap/BusinessPartnerBulkReplicateRequestIn?tenantId=<identityzone>
-> ```
-
 Following are the endpoints for SOAP replication in SAP Master Data Integration - Business Partners. You can call these endpoints through HTTP POST requests:
 
-All values required can be retrieved from **SAP BTP Cockpit \> Subaccount \> Spaces \> Service \> Service Instance \> Service Keys** :
-
--   TenantHost/Subdomain: Value corresponding to identityzone
-
--   tenantId: Value corresponding to identityzone
-
--   BusinessSystemName/SourceSystem: Value for own system
-
+**<base\_uri\>** value corresponds to **uri** value retrieved from **SAP BTP Cockpit \> Subaccount \> Spaces \> Service \> Service Instance \> Service Keys**.
 
 
 <table>
@@ -44,7 +28,7 @@ BusinessPartner Inbound
 </td>
 <td valign="top">
 
-`https://one-mds.cfapps.{region}.hana.ondemand.com/businesspartner/v0/soap/BusinessPartnerBulkReplicateRequestIn` 
+`<base_uri>/businesspartner/v0/soap/BusinessPartnerBulkReplicateRequestIn` 
 
 </td>
 </tr>
@@ -56,7 +40,7 @@ BusinessPartner Confirmation Inbound
 </td>
 <td valign="top">
 
-`https://one-mds.cfapps.{region}.hana.ondemand.com/businesspartner/v0/soap/sinessPartnerBulkReplicateRequestConfIn` 
+`<base_uri>/businesspartner/v0/soap/BusinessPartnerBulkReplicateRequestConfIn` 
 
 </td>
 </tr>
@@ -68,7 +52,7 @@ BusinessPartner Relationship Inbound
 </td>
 <td valign="top">
 
-`https://one-mds.cfapps.{region}.hana.ondemand.com/businesspartner/v0/soap/BusinessPartnerRelationshipBulkReplicateRequestIn` 
+`<base_uri>/businesspartner/v0/soap/BusinessPartnerRelationshipBulkReplicateRequestIn` 
 
 </td>
 </tr>
@@ -80,7 +64,7 @@ BusinessPartner Relationship Confirmation Inbound
 </td>
 <td valign="top">
 
-`https://one-mds.cfapps.{region}.hana.ondemand.com/businesspartner/v0/soap/BusinessPartnerRelationshipBulkReplicateRequestConfirmIn` 
+`<base_uri>/businesspartner/v0/soap/BusinessPartnerRelationshipBulkReplicateRequestConfirmIn` 
 
 </td>
 </tr>
@@ -92,7 +76,7 @@ KeyMapping Inbound
 </td>
 <td valign="top">
 
-`https://one-mds.cfapps.{region}.hana.ondemand.com/businesspartner/v0/soap/KeyMappingBulkReplicateRequestIn` 
+`<base_uri>/businesspartner/v0/soap/KeyMappingBulkReplicateRequestIn` 
 
 </td>
 </tr>
@@ -104,18 +88,27 @@ KeyMapping Confirmation Inbound
 </td>
 <td valign="top">
 
-`https://one-mds.cfapps.{region}.hana.ondemand.com/businesspartner/v0/soap/KeyMappingBulkReplicateRequestConfirmIn` 
+`<base_uri>/businesspartner/v0/soap/KeyMappingBulkReplicateRequestConfirmIn` 
 
 </td>
 </tr>
 </table>
 
-Note:
+These endpoints support Basic Authentication and OAuth authentication.
 
-SOAP endpoints of Master Data Integration support HEAD requests.This enables clients to check connectivity with the SOAP APIs of Master Data Integration.For example:
+-   In Basic Authentication: **username** is the **clientid** and **password** is the **clientsecret** from your service keys.
+-   In OAuth Authentication: Token can be generated using **clientid**, **clientsecret** and **uaa.url** from your service keys.
 
--   When performing "Check Connection" on Communication Arrangement UI in SAP S/4HANA Cloud.
-
--   When performing "Ping Web Service" in SOAMANAGER in SAP S/4HANA.
-
+> ### Note:  
+> 1.  If you are using Basic Authentication, the URL query parameter **tenantId** is mandatory. The value of this parameter corresponds to **identityzone** from your service keys.
+> 
+>     For example:
+> 
+>     ```
+>     https://one-mds.cfapps.<region>.hana.ondemand.com:443/businesspartner/v0/soap/BusinessPartnerBulkReplicateRequestIn?tenantId=<identityzone>
+>     ```
+> 
+> 2.  SOAP endpoints of Master Data Integration also support HEAD requests. This enables clients to check connectivity with the SOAP APIs of Master Data Integration. For example:
+>     -   When performing "Check Connection" on Communication Arrangement UI in SAP S/4HANA Cloud.
+>     -   When performing "Ping Web Service" in SOAMANAGER in SAP S/4HANA.
 

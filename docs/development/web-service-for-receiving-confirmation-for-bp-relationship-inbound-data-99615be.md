@@ -2,10 +2,6 @@
 
 # Web Service for Receiving Confirmation for BP Relationship Inbound Data
 
-Inbound Interface for Business Partner Relationships Data Replication Confirmation
-
-Inbound Interface for Business Partner Relationships Data Replication Confirmation.
-
 
 
 <a name="loio99615becc4ed4d5899782079fcf5edf1__description"/>

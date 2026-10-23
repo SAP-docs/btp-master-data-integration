@@ -2,9 +2,7 @@
 
 # Configuring Clients
 
-Depending on how you intend to use SAP Master Data Integration, you need to provide client configuration for each connected application. You can provide client configuration when you create a service instance to connect an application, or via an update of the service instance. Please refer to [Connecting Applications via Service Instance](connecting-applications-via-service-instances-e01bb46.md) for more details.
-
-This page lists the available configuration attributes.
+It is recommended to provide the following client configuration for every client which you connect to SAP Master Data Integration.
 
 
 
@@ -12,26 +10,27 @@ This page lists the available configuration attributes.
 
 ## `businessSystemId` 
 
-The `businessSystemId` attribute serves two purposes:
+The `businessSystemId` attribute identifies a client. Hence, it is recommended to set the `businessSystemId`. This identifier is maintained in the form of the `businessSystemId` service instance parameter. If it is not provided, the client is identified by a technical identifier, for example, when configuring permissions in SAP Business Data Orchestration.
 
-1.  It acts as display name for the client in the distribution model configuration of the Business Data Orchestration UI.
-
-2.  It is mandatory to integrate with the SOAP API for business partners.
-
-
-Please refer to [Configuring `businessSystemId` ](configuring-businesssystemids-for-client-applications-b99332f.md) for more details.
+For more details, see [Configuring `businessSystemId`](configuring-businesssystemids-for-client-applications-b99332f.md).
 
 
 
-<a name="loio0f2dc7862e994d788fffeaa5f570ac2f__writepermissions"/>
+<a name="loio0f2dc7862e994d788fffeaa5f570ac2f__configuring-permissions"/>
 
-## `writePermissions` 
+## Configuring Permissions
 
-Sets write permissions for master data \(e.g., create, update, delete\).
+Master Data Integration allows you to configure which data a client is allowed to read and/or modify. These permissions are maintained in the form of distribution models in SAP Business Data Orchestration.
 
-You should only grant the write permissions that the application needs.
+For more details, see [Configuring Permissions](configuring-permissions-8fe4492.md).
 
-Please refer to [Configuring `writePermissions` ](configuring-writepermissions-8fe4492.md) for more details.
+
+
+<a name="loio0f2dc7862e994d788fffeaa5f570ac2f__situational-client-configuration"/>
+
+## Situational Client Configuration
+
+The following configuration options allow you to specify additional identifiers for the client. Unless specified otherwise in scenario documentation, these identifiers are not required.
 
 
 
@@ -39,13 +38,9 @@ Please refer to [Configuring `writePermissions` ](configuring-writepermissions-8
 
 ## `globalTenantId` 
 
-Sets the `globalTenantId` attribute of the client.
+Sets the `globalTenantId` attribute for clients. This attribute defines the Globally Unique Tenant ID \(GTID\) returned by the Master Data Integration Events API when identifying the client as the last significant writer of master data. Configure this only if the client documentation requires it.
 
-It is used when returning the Globally Unique Tenant ID \(GTID\) of the last significant writer on the SAP Master Data Integration Events API. If a client is the last significant writer, the value of its `globalTenantId` attribute is the one returned by the Events API.
-
-You should only configure this if the documentation of the connected application demands it.
-
-Please refer to [Configuring `globalTenantId` ](configuring-globaltenantid-e23428e.md) for more details.
+For more details, see [Configuring `globalTenantId`](configuring-globaltenantid-e23428e.md).
 
 
 
@@ -53,11 +48,7 @@ Please refer to [Configuring `globalTenantId` ](configuring-globaltenantid-e2342
 
 ## `logSys` 
 
-Sets the `logSys` attribute of the client.
+Sets the `logSys` attribute of the client. This attribute defines the logical system identifier returned by the SAP Master Data Integration Events API when identifying the client as the last significant writer of master data. Configure this only if the client documentation requires it.
 
-It is used when returning the logical system of the last significant writer on the SAP Master Data Integration Events API. If a client is the last significant writer, the value of its `logSys` attribute is the one returned by the Events API.
-
-You should only configure this if the documentation of the connected application demands it.
-
-Please refer to [Configuring `logSys` ](configuring-logsys-a59464b.md) for more details.
+For more details, see [Configuring `logSys`](configuring-logsys-a59464b.md).
 

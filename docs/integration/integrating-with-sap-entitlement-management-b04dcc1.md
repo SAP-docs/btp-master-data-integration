@@ -10,6 +10,5 @@ Refer to the [Master Data Integration Chapter](https://help.sap.com/docs/SAP_ENT
 > The setup instructions for the below master data are covered in the client-specific central integration chapter.
 > 
 > -   Business Partner
-> 
 > -   Product
 

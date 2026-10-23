@@ -196,7 +196,7 @@ Create extension fields and use additional *SOAP Mapping* for these fields for S
 
 With the app *Manage Business Object Type*, you can create extension fields to distribute more than only the standard data for a business object type, and perform additional *SOAP Mapping* if you are using SOAP interfaces for Business Partner or Product services and want to use these fields in a SOAP setup.
 
-Action: For more information, see [Using the Manage Business Object Type App](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/4841c92c3aec46bbaeb5abf2fdab9d00.html "") :arrow_upper_right:.
+Action: For more information, see [Using the Manage Business Object Type App](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/4841c92c3aec46bbaeb5abf2fdab9d00.html "Business object type configuration enables business context application during master data distribution and allows extension of business object types with custom fields and structures. Use this to control data distribution based on legal entitlements and to add custom attributes to standard business objects.") :arrow_upper_right:.
 
 </td>
 <td valign="top">
@@ -252,8 +252,6 @@ Configure the mapping of service instances with the app *Configure Destination M
 
 Using the app *Configure Destination Mapping*, you can configure the mapping between the service instance that represents a client in SAP Master Data Integration and the service instance that represents a service in SAP Cloud ALM. The mapping is required for the monitoring of master data transfer between services that send and/or receive data according to the configuration of the respective distribution model.
 
-Action: For more information, see [Configure Destination Mapping](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/a0a62b1be79549e681c5997f371b3095.html "") :arrow_upper_right:.
-
 </td>
 <td valign="top">
 
@@ -306,7 +304,7 @@ Monitor the distribution with the app *Display Distribution Status*.
 </td>
 <td valign="top">
 
-Using the app *Display Distribution Status*, you can display information about the distribution status of an object and, in case of status *Failed*, retrigger the replication. For more information, see [Display Distribution Status](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/18cfef78225e4ae8b286386883967532.html "") :arrow_upper_right:.
+Using the app *Display Distribution Status*, you can display information about the distribution status of an object and, in case of status *Failed*, retrigger the replication.
 
 </td>
 <td valign="top">
@@ -416,7 +414,7 @@ Configure master data ownership on object type level using the *Manage Data Owne
 
 Using the *Manage Data Ownership* app, you can specify a system as data owner for a business object type.
 
-Action: For more information, see [Manage Data Ownership](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/b3c2990828864239a5b96aeea24cd93e.html "") :arrow_upper_right:.
+Action: For more information, see [Manage Data Ownership](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/b3c2990828864239a5b96aeea24cd93e.html "Master data ownership configuration that designates a single system as the authoritative source of truth for specific business object types across all connected instances. Use this app to establish clear data governance by defining which system owns master data and controlling create, change, and delete authorizations for non-owner systems.") :arrow_upper_right:.
 
 </td>
 <td valign="top">
@@ -528,7 +526,7 @@ Enhanced value help for cost centers
 
 For *Object Selection* and *Data Scope* filters, a new value help for cost centers is available that allows filtering for cost centers with the actual cost center ID.
 
-Action: For more information on filtering, see [Maintenance of the Distribution Model in Business Data Orchestration](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/ef9398e6f60a44568d106f71ea4d5cfa.html "The distribution model specifies the configuration according to which master data is replicated from provider to consumer.") :arrow_upper_right:.
+Action: For more information on filtering, see [Maintenance of the Distribution Model in Business Data Orchestration](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/ef9398e6f60a44568d106f71ea4d5cfa.html "The distribution model enables you to configure how master data is replicated from provider systems to consumer systems in Business Data Orchestration, including object selection filters and data scope settings. Use this to control which master data objects and attributes are distributed between connected systems, ensuring precise and efficient data replication across your landscape.") :arrow_upper_right:.
 
 </td>
 <td valign="top">
@@ -584,7 +582,7 @@ New API for Business Partner
 
 Introduction of a new API for Business Partner that supports replication with SOAP messages.
 
-Action: For more information, see [Maintenance of the Distribution Model in Business Data Orchestration](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/ef9398e6f60a44568d106f71ea4d5cfa.html "The distribution model specifies the configuration according to which master data is replicated from provider to consumer.") :arrow_upper_right:.
+Action: For more information, see [Maintenance of the Distribution Model in Business Data Orchestration](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/ef9398e6f60a44568d106f71ea4d5cfa.html "The distribution model enables you to configure how master data is replicated from provider systems to consumer systems in Business Data Orchestration, including object selection filters and data scope settings. Use this to control which master data objects and attributes are distributed between connected systems, ensuring precise and efficient data replication across your landscape.") :arrow_upper_right:.
 
 </td>
 <td valign="top">
@@ -640,7 +638,7 @@ Deletion of Business Partner master data via SOAP
 
 SAP Master Data Integration service integrates with SAP Data Retention Manager\(DRM\) to check for the End of Purpose of a Business Partner in applications on SAP Business Technology Platform.
 
-Action: For more information, see  <?sap-ot O2O class="- topic/xref " href="9619262e34f84762a4d81d68ed09e204.xml" text="" desc="" xtrc="xref:12" xtrf="file:/home/builder/src/dita-all/ctw1573735083641/loio84393ac3a27149828384dc3399c04ed7_en-US/src/content/localization/en-us/ebf5291215414ad595baccda3b4f6ecc.xml" output-class="" outputTopicFile="file:/home/builder/tp.net.sf.dita-ot/2.3/plugins/com.elovirta.dita.markdown_1.3.0/xsl/dita2markdownImpl.xsl" ?> .
+Action: For more information, see  <?sap-ot O2O class="- topic/xref " href="9619262e34f84762a4d81d68ed09e204.xml" text="" desc="" xtrc="xref:10" xtrf="file:/home/builder/src/dita-all/ctw1573735083641/loio84393ac3a27149828384dc3399c04ed7_en-US/src/content/localization/en-us/ebf5291215414ad595baccda3b4f6ecc.xml" output-class="" outputTopicFile="file:/home/builder/tp.net.sf.dita-ot/2.3/plugins/com.elovirta.dita.markdown_1.3.0/xsl/dita2markdownImpl.xsl" ?> .
 
 </td>
 <td valign="top">
@@ -696,7 +694,7 @@ Create MDO Distribution Model for Business Partner Replication
 
 You can configure distribution model, which will be used to replicate the Business Partners from the SAP Master Data Integration service to client systems.
 
-Action: For more information, see  <?sap-ot O2O class="- topic/xref " href="659f09eb7d4a40bba9974d60bcd291de.xml" text="" desc="" xtrc="xref:13" xtrf="file:/home/builder/src/dita-all/ctw1573735083641/loio84393ac3a27149828384dc3399c04ed7_en-US/src/content/localization/en-us/ebf5291215414ad595baccda3b4f6ecc.xml" output-class="" outputTopicFile="file:/home/builder/tp.net.sf.dita-ot/2.3/plugins/com.elovirta.dita.markdown_1.3.0/xsl/dita2markdownImpl.xsl" ?>  
+Action: For more information, see  <?sap-ot O2O class="- topic/xref " href="659f09eb7d4a40bba9974d60bcd291de.xml" text="" desc="" xtrc="xref:11" xtrf="file:/home/builder/src/dita-all/ctw1573735083641/loio84393ac3a27149828384dc3399c04ed7_en-US/src/content/localization/en-us/ebf5291215414ad595baccda3b4f6ecc.xml" output-class="" outputTopicFile="file:/home/builder/tp.net.sf.dita-ot/2.3/plugins/com.elovirta.dita.markdown_1.3.0/xsl/dita2markdownImpl.xsl" ?>  
 
 </td>
 <td valign="top">

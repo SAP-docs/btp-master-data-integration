@@ -23,20 +23,16 @@ When a client is deleted, the value of its `globalTenantId` attribute is no long
 > ### Note:  
 > You should only configure `globalTenantId` if the documentation of the connected application demands it.
 
-To configure the `globalTenantId` , open the SAP BTP cockpit, and navigate to the service instance that is used to connect your application.
+To configure the `globalTenantId`, open the SAP BTP cockpit, and navigate to the service instance that is used to connect your application.
 
 View and update attributes as follows:
 
 1.  Navigate to the service instance.
-
 2.  Select **... -\> View Parameters** to view the current attribute configuration of the service instance.
-
 3.  Copy the JSON object with the current state of attributes.
+4.  Select **... -\> Update**. Paste the existing JSON object and add, update, or remove the relevant attributes. Note that the update operation does not patch the existing configuration, it replaces the full state of configuration. Therefore, it is important to provide all relevant attributes in the update operation.
 
-4.  Select **... -\> Update** . Paste the existing JSON object and add, update, or remove the relevant attributes. Note that the update operation does not patch the existing configuration, it replaces the full state of configuration. Therefore, it is important to provide all relevant attributes in the update operation.
-
-
-Add the following attribute to configure the `globalTenantId` .
+Add the following attribute to configure the `globalTenantId`.
 
 ```
 "globalTenantId": "<globallyUniqueTenantId>"
@@ -45,7 +41,5 @@ Add the following attribute to configure the `globalTenantId` .
 The `globalTenantId` attribute has to meet the following constraints:
 
 -   A length of at least 1 up to 40 characters.
-
--   Consist of only alphanumeric characters and special characters `-` , `.` , `_` , and `~` .
-
+-   Consist of only alphanumeric characters and special characters `-` , `.` , `_` , and `~`.
 

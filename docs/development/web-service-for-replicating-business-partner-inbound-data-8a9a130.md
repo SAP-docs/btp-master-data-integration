@@ -8,9 +8,19 @@
 
 ## Description
 
-Technical name: `BusinessPartnerSUITEBulkReplicateRequest_In` .
+Technical name: `BusinessPartnerSUITEBulkReplicateRequest_In`.
 
 This service enables you to replicate Business Partner data from the client system to SAP Master Data Integration - Business Partners system.
+
+
+
+<a name="loio8a9a1305ac764111b648e3303f24c784__actioncode-supported-in-soap-based-replication"/>
+
+## ActionCode Supported in SOAP-based Replication
+
+The SOAP Master Data Integration service for Business Partners supports only the specific actionCode value listed below for all Business Partner service nodes
+
+**actionCode ="04"** 
 
 
 
@@ -1752,6 +1762,38 @@ BusinessPartner/organization
 </td>
 <td valign="top">
 
+LegalEntityTypeCode
+
+</td>
+<td valign="top">
+
+Legal entity type of the organization.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Common/Organisation/LegalEntityTypeCode
+
+</td>
+<td valign="top">
+
+legalEntityType
+
+</td>
+<td valign="top">
+
+BusinessPartner/organization
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
 LocationStandardID
 
 </td>
@@ -2772,6 +2814,38 @@ Mandatory
 
 </td>
 </tr>
+<tr>
+<td valign="top">
+
+CollectionAuthorisationIndicator
+
+</td>
+<td valign="top">
+
+Indicates if a direct debit \(collection authorization\) exists for the bank account.
+
+</td>
+<td valign="top">
+
+BusinessPartner/BankDetails/CollectionAuthorisationIndicator
+
+</td>
+<td valign="top">
+
+isCollectionAuthorized
+
+</td>
+<td valign="top">
+
+BusinessPartner/bankAccounts
+
+</td>
+<td valign="top">
+
+Optional
+
+</td>
+</tr>
 </table>
 
 
@@ -2825,17 +2899,17 @@ Necessity
 <tr>
 <td valign="top">
 
-PartyTaxID
+LONG\_PartyTaxID / PartyTaxID
 
 </td>
 <td valign="top">
 
-Specifies the tax number.
+Specifies the tax number. Either of LONG\_PartyTaxID or PartyTaxID can have data.
 
 </td>
 <td valign="top">
 
-BusinessPartner/TaxNumber/PartyTaxID
+BusinessPartner/TaxNumberLONG\_PartyTaxID / BusinessPartner/TaxNumber/PartyTaxID
 
 </td>
 <td valign="top">
@@ -5355,38 +5429,6 @@ BusinessPartner/addressData/personPostalAddress,BusinessPartner/addressData/orga
 </td>
 <td valign="top">
 
-AdditionalRegionalStructureCityCode
-
-</td>
-<td valign="top">
-
-City or District supplement
-
-</td>
-<td valign="top">
-
-BusinessPartner/AddressInformation/Address/PostalAddress/AdditionalRegionalStructureCityCode
-
-</td>
-<td valign="top">
-
-additionalCityName
-
-</td>
-<td valign="top">
-
-BusinessPartner/addressData/personPostalAddress,BusinessPartner/addressData/organizationPostalAddress
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
- 
-
-</td>
-<td valign="top">
-
 CareOfName
 
 </td>
@@ -7387,6 +7429,38 @@ BusinessPartner/customerInformation
 <tr>
 <td valign="top">
 
+ 
+
+</td>
+<td valign="top">
+
+PaymentReasonCode
+
+</td>
+<td valign="top">
+
+Payment reason code at customer level.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Customer/PaymentReasonCode
+
+</td>
+<td valign="top">
+
+paymentReasonCode
+
+</td>
+<td valign="top">
+
+BusinessPartner/customerInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 **SalesArrangement** 
 
 </td>
@@ -8539,6 +8613,134 @@ BusinessPartner/customerInformation/accountingInformation
 <tr>
 <td valign="top">
 
+ 
+
+</td>
+<td valign="top">
+
+GeneralLedgerAccountReference
+
+</td>
+<td valign="top">
+
+The reconciliation account in G/L accounting is the account which is updated parallel to the subledger account for normal postings \(for example, invoice or payment\).
+
+</td>
+<td valign="top">
+
+BusinessPartner/Customer/AccountingInformation/GeneralLedgerAccountReference/ID
+
+</td>
+<td valign="top">
+
+reconciliationAccount
+
+</td>
+<td valign="top">
+
+BusinessPartner/customerInformation/accountingInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+Note
+
+</td>
+<td valign="top">
+
+Free-text memo for accounting.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Customer/AccountingInformation/Note
+
+</td>
+<td valign="top">
+
+accountMemo
+
+</td>
+<td valign="top">
+
+BusinessPartner/customerInformation/accountingInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+PaymentAdvicesByEDIIndicator
+
+</td>
+<td valign="top">
+
+Payment advice sent by EDI.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Customer/AccountingInformation/PaymentAdvicesByEDIIndicator
+
+</td>
+<td valign="top">
+
+paymentAdviceByEDI
+
+</td>
+<td valign="top">
+
+BusinessPartner/customerInformation/accountingInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+PaymentReasonCode
+
+</td>
+<td valign="top">
+
+Payment reason code at accounting level.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Customer/AccountingInformation/PaymentReasonCode
+
+</td>
+<td valign="top">
+
+paymentReasonCode
+
+</td>
+<td valign="top">
+
+BusinessPartner/customerInformation/accountingInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 **Accounting Permitted Alternative Payer** 
 
 </td>
@@ -8839,6 +9041,70 @@ alternativePayees
 <td valign="top">
 
 BusinessPartner/supplierInformation/alternativePayees
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+AlternativePayeeAllowedIndicator
+
+</td>
+<td valign="top">
+
+Whether an alternative payee is permitted for this supplier.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/AlternativePayeeAllowedIndicator
+
+</td>
+<td valign="top">
+
+alternativePayeeIsAllowed
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+PaymentReasonCode
+
+</td>
+<td valign="top">
+
+Payment reason code at supplier level.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/PaymentReasonCode
+
+</td>
+<td valign="top">
+
+paymentReasonCode
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation
 
 </td>
 </tr>
@@ -9186,6 +9452,198 @@ BusinessPartner/Supplier/ProcurementArrangement/PurchasingTerms/CashDiscountTerm
 <td valign="top">
 
 paymentTermCode
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/purchasingArrangements
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+OrderMinimumAmount
+
+</td>
+<td valign="top">
+
+Minimum order amount for this purchasing arrangement.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/ProcurementArrangement/PurchasingTerms/OrderMinimumAmount
+
+</td>
+<td valign="top">
+
+orderMinimumAmount
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/purchasingArrangements
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+ServiceBasedInvoiceVerificationIndicator
+
+</td>
+<td valign="top">
+
+Indicator for service-based invoice verification.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/ProcurementArrangement/PurchasingTerms/ServiceBasedInvoiceVerificationIndicator
+
+</td>
+<td valign="top">
+
+serviceBasedInvoiceVerification
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/purchasingArrangements
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+DocumentIndexAllowedIndicator
+
+</td>
+<td valign="top">
+
+Indicator for whether document index is allowed.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/ProcurementArrangement/PurchasingTerms/DocumentIndexAllowedIndicator
+
+</td>
+<td valign="top">
+
+documentIndexIsAllowed
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/purchasingArrangements
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+TransportServiceLevelCode
+
+</td>
+<td valign="top">
+
+Transport service level code.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/ProcurementArrangement/PurchasingTerms/TransportServiceLevelCode
+
+</td>
+<td valign="top">
+
+transportServiceLevel
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/purchasingArrangements
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+EvaluatedReceiptSettlementIndicator
+
+</td>
+<td valign="top">
+
+Evaluated receipt settlement \(ERS\) indicator.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/ProcurementArrangement/PurchasingTerms/EvaluatedReceiptSettlementIndicator
+
+</td>
+<td valign="top">
+
+evaluatedReceiptSettlement
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/purchasingArrangements
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+ReturnItemsEvaluatedReceiptSettlementIndicator
+
+</td>
+<td valign="top">
+
+ERS indicator for return items.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/ProcurementArrangement/PurchasingTerms/ReturnItemsEvaluatedReceiptSettlementIndicator
+
+</td>
+<td valign="top">
+
+evaluatedReceiptSettlementForReturns
 
 </td>
 <td valign="top">
@@ -9607,6 +10065,102 @@ accountingClerkInitials
 <td valign="top">
 
 supplierInformation/accountingInformation/accountingClerkInitials
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+Note
+
+</td>
+<td valign="top">
+
+Free-text memo for accounting.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/AccountingInformation/Note
+
+</td>
+<td valign="top">
+
+accountMemo
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/accountingInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+PaymentAdvicesByEDIIndicator
+
+</td>
+<td valign="top">
+
+Payment advice sent by EDI.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/AccountingInformation/PaymentAdvicesByEDIIndicator
+
+</td>
+<td valign="top">
+
+paymentAdviceByEDI
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/accountingInformation
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+PaymentReasonCode
+
+</td>
+<td valign="top">
+
+Payment reason code at accounting level.
+
+</td>
+<td valign="top">
+
+BusinessPartner/Supplier/AccountingInformation/PaymentReasonCode
+
+</td>
+<td valign="top">
+
+paymentReasonCode
+
+</td>
+<td valign="top">
+
+BusinessPartner/supplierInformation/accountingInformation
 
 </td>
 </tr>

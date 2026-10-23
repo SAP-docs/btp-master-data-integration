@@ -2,12 +2,23 @@
 
 # Configuring Monitoring with SAP Cloud ALM
 
-To monitor SAP Master Data Integration service and the processing of of the data flow, it is recommended to use SAP Cloud ALM.
+Data distribution with SAP Master Data Integration can be monitored in SAP Cloud ALM.
 
-To learn more about the setup of SAP Master Data Integration in SAP Cloud ALM, please refer to the following setup steps:
 
--   [Configure Monitoring in Business Data Orchestration](https://help.sap.com/docs/SAP_MASTER_DATA_INTEGRATION/8ce78b673ef04cc1bcfeb01c93ef7885/b672fe22bc2a48228b668dbfbc731da0.html?locale=en-US&q=alm) 
 
--   [Configure Monitoring in Business Data Orchestration for SAP Master Data Integration service](https://help.sap.com/docs/SAP_MASTER_DATA_INTEGRATION/8ce78b673ef04cc1bcfeb01c93ef7885/8cb7b6ae68bd4f33bb0beb6736d268cd.html?locale=en-US&q=alm) 
+<a name="loio3acfe15da6c1436290ed3601e398b0bc__prerequisites"/>
 
+## Prerequisites
+
+-   Have access to SAP Cloud ALM. To request SAP Cloud ALM, see [Requesting SAP Cloud ALM](https://help.sap.com/docs/cloud-alm/setup-administration/provisioning?ai=true).
+
+
+
+<a name="loio3acfe15da6c1436290ed3601e398b0bc__context"/>
+
+## Context
+
+The monitoring itself takes place in the *Integration & Exception Monitoring* application in SAP Cloud ALM, where you can monitor the sending and receiving of messages on a technical level. For more information about the application and how to configure it, see [Setting Up the Integration & Exception Monitoring App](https://help.sap.com/docs/CROSS_PRODUCT_BUSINESS_SUITE/ced859289b25464c9c6a3a32c60a815a/00414021d9f34f40a2ad03ef2b49771d.html?ai=true#setting-up-the-integration-&-exception-monitoring-app).
+
+Once the entire setup is complete, you can find information on the concrete monitoring of master data in SAP Cloud ALM documentation under [Monitoring Master Data Replication](https://help.sap.com/docs/cloud-alm/applicationhelp/monitoring-master-data-replication?ai=true).
 

@@ -19,7 +19,7 @@ The partial data handling feature ensures that there is no data loss for scenari
 -   The service does not support all roles. The data corresponding to a role, which is not supported on the service is not present in the outbound message. If the role is properly maintained in the exclude-filter on the connected system, data corresponding to this role is not overwritten when replication happens to the connected system.
 
 
-For more details about include-filters and exclude-filters, refer to the following documentation: [help.sap.com](https://help.sap.com/viewer/index) [**SAP S/4HANA \> Cross Components \> Data Replication Framework \> Define Filter Criteria** ](https://help.sap.com/viewer/8308e6d301d54584a33cd04a9861bc52/1809.000/en-US/bfc3b321489348a2892ec9e1eb357084.html) .
+For more details about include-filters and exclude-filters, see [Define Filter Criteria \(WebDynpro\)](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/8308e6d301d54584a33cd04a9861bc52/7571b575ebc4448a93fab31838ae1b8c.html).
 
 
 
@@ -30,11 +30,7 @@ For more details about include-filters and exclude-filters, refer to the followi
 For more details on reduced data model scope handling, refer to the following SAP Notes:
 
 -   [SAP Note 2659038](http://help.sap.com/disclaimer?site=https://launchpad.support.sap.com/#/notes/2659038) 
-
 -   [SAP Note 2733112](http://help.sap.com/disclaimer?site=https://launchpad.support.sap.com/#/notes/2733112) 
-
 -   [SAP Note 3087667](http://help.sap.com/disclaimer?site=https://launchpad.support.sap.com/#/notes/3087667) 
-
 -   [DRF Configuration](https://help.sap.com/viewer/c7713d6177ad479d9ea00958db9f2f81/CLOUD/en-US/5877c7670348479889c3a756bfd87e90.html) 
-
 

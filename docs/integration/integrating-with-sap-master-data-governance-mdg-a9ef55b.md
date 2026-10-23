@@ -14,7 +14,9 @@ Master Data Management capabilities with SAP Master Data Governance are for exam
 
 
 > ### Note:  
-> The support for SAP Master Data Governance use cases with integration to SAP Master Data Integration is currently limited to a pure replication scenario from SAP Master Data Governance to SAP Master Data Integration Service.
+> The support for SAP Master Data Governance use cases with integration to SAP Master Data Integration is currently limited to a pure replication scenario from SAP Master Data Governance to SAP Master Data Integration Service \(which means, creating records centrally in SAP Master Data Governance and only replicate the records via SAP Master Data Integration\).
+> 
+> Current replication scenarios in SAP Master Data Integration support [multi-writer scenarios](../features/support-for-multiwriter-scenarios-9121c31.md) in which changes to master data records are immediately replicated in the landscape. Additional governance processes, where customers can configure ownership for an SAP Master Data Governance system that instructs SAP Master Data Integration what data to replicate, are not yet supported. See [SAP Roadmap Explorer](https://roadmaps.sap.com/board?PRODUCT=73555000100800002242&range=CURRENT-LAST#;INNO=139B28CB2E8C1EDEA7CB8EB40108E288) for upcoming changes on master data governance.
 
 Refer to [SAP Master Data Governance \(MDG\)](https://www.sap.com/products/technology-platform/master-data-governance.html) for more information.
 

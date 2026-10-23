@@ -6,7 +6,7 @@
 
 
 
-**2022 - 2024**
+**2022 - 2026**
 
 
 <table>
@@ -71,6 +71,486 @@ Latest Revision
 Available as of
 
 </th>
+</tr>
+<tr>
+<td valign="top">
+
+Business Data Orchestration
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Deprecation of **Configure Monitoring**, **Configure Destination Mapping**, and **Display Distribution Status**.
+
+</td>
+<td valign="top">
+
+The following applications will be deprecated in six months:
+
+-   **Configure Monitoring**
+-   **Configure Destination Mapping**
+-   **Display Distribution Status**
+
+These applications will remain available and fully functional during this period. After the six-month transition period, they will be retired and no longer supported.
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Announcement
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+Business Data Orchestration
+
+</td>
+<td valign="top">
+
+2026-03-12
+
+</td>
+<td valign="top">
+
+2026-03-12
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Business Data Orchestration
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Deprecation of Configure Context and Configure Object ID Behavior applications
+
+</td>
+<td valign="top">
+
+With this release, the applications **Configure Context** and **Configure Object ID Behaviour** are now deprecated. There will be no direct replacement for these applications, as they are no longer needed for the continued distribution of master data between SAP S/4 HANA and other components.
+
+However, please note the following:
+
+-   Roles that were previously created will continue to function as before.
+-   Newly created roles will no longer include these entries.
+
+
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+Deprecated
+
+</td>
+<td valign="top">
+
+Announcement
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+Business Data Orchestration
+
+</td>
+<td valign="top">
+
+2026-02-19
+
+</td>
+<td valign="top">
+
+2026-02-19
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Business Data Orchestration
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+New Key for Distribution Models
+
+</td>
+<td valign="top">
+
+With this release, Distribution Models will now use two separate keys.
+
+-   A system-generated Model-ID is introduced as the technical key for SAP S/4 HANA integration. The Model-ID is created automatically, cannot be changed, and is used as a filter value in the SAP S/4 HANA applications Monitor Replication and Replicate by Replicate Model.
+
+-   A Model-Name is introduced as the business-relevant identifier and replaces the previously displayed Model-ID in the UI.
+
+    The Model-Name can be defined and adjusted.
+
+
+For existing Distribution Models, the Model-Name is automatically initialized with the previously used Model-ID.
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+New
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Technology Platform
+
+</td>
+<td valign="top">
+
+2026-01-15
+
+</td>
+<td valign="top">
+
+2026-01-15
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Master Data Integration 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Integration Models
+
+</td>
+<td valign="top">
+
+A new master data type is released to production - sap.odm.procurement.orgunit.PurchasingOrganizationPlantAssignment
+
+For more information, see [Integration Models](../about-this-service/integration-models-8882bf9.md)
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+New
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Technology Platform
+
+</td>
+<td valign="top">
+
+2025-07-30
+
+</td>
+<td valign="top">
+
+2025-07-30
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Master Data Integration 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+About This Service
+
+</td>
+<td valign="top">
+
+Additional information related to Master Data Integration such as, links to service roadmap,technology blogs, customer stories etc, can be found in the newly renamed topic [Learning Journey](../about-this-service/learning-journey-12f9f4b.md).
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Technology Platform
+
+</td>
+<td valign="top">
+
+2025-04-25
+
+</td>
+<td valign="top">
+
+2025-04-29
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Master Data Integration 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Monitoring and Troubleshooting
+
+</td>
+<td valign="top">
+
+The troubleshooting guide and FAQs for SAP Master Data Integtration is now available under [Monitoring and Troubleshooting](../monitoring-and-troubleshooting/monitoring-and-troubleshooting-25b9501.md). The content has been migrated from the Guided Answers tool, as its depricated.
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+General Availability
+
+</td>
+<td valign="top">
+
+Changed
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Technology Platform
+
+</td>
+<td valign="top">
+
+2025-04-17
+
+</td>
+<td valign="top">
+
+2025-04-28
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Business Data Orchestration 
+
+</td>
+<td valign="top">
+
+-   Cloud Foundry
+
+
+
+</td>
+<td valign="top">
+
+Deprecation of **Configure Context** and **Configure Object ID Behavior** applications
+
+</td>
+<td valign="top">
+
+As of the end of this year, the applications **Configure Context** and **Configure Object ID Behavior** will be deprecated. There will be no direct replacement for these applications, as they are no longer needed for the continued distribution of master data between SAP S/4 HANA and other components.
+
+However, please note the following:
+
+-   The applications will remain available for the time being, including the option to access them via SAP S/4 HANA in Business Data Orchestration.
+-   Roles that were previously created will continue to function as before.
+-   Newly created roles will no longer include these entries.
+
+
+
+</td>
+<td valign="top">
+
+Info only
+
+</td>
+<td valign="top">
+
+Deprecated
+
+</td>
+<td valign="top">
+
+Announcement
+
+</td>
+<td valign="top">
+
+Technology
+
+</td>
+<td valign="top">
+
+Not applicable
+
+</td>
+<td valign="top">
+
+SAP Business Technology Platform
+
+</td>
+<td valign="top">
+
+2025-08-21
+
+</td>
+<td valign="top">
+
+2025-08-21
+
+</td>
 </tr>
 <tr>
 <td valign="top">
@@ -623,7 +1103,7 @@ Documentation for General Setup of SAP Master Data Orchestration
 </td>
 <td valign="top">
 
-A documentation for the general setup of SAP Master Data Orchestration is now available. For more information, see [General Setup of Business Data Orchestration](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/0bed505b149b4ec6af24bf503a45708b.html "") :arrow_upper_right: 
+A documentation for the general setup of SAP Master Data Orchestration is now available. For more information, see [General Setup of Business Data Orchestration](https://help.sap.com/viewer/8ce78b673ef04cc1bcfeb01c93ef7885/CLOUD/en-US/0bed505b149b4ec6af24bf503a45708b.html "Get an overview of Business Data Orchestration, of master data distribution and push and pull modes.") :arrow_upper_right: 
 
 </td>
 <td valign="top">
@@ -1217,8 +1697,6 @@ Protect administrative access by Multi Factor Authentication
 <td valign="top">
 
 As part of securing our GenericConfiguration Odata API, we have introduced special scope check for GenericConfiguration. Customers are now required to access GenericConfiguration Odata API with a Business User. To assign the required scopes to the Business User please add`BusinessConfigurationAdmin` role to the user.
-
-Action: For more information, see [Authentication and Authorization](../initial-setup-and-administration/authentication-and-authorization-1afed34.md) 
 
 </td>
 <td valign="top">

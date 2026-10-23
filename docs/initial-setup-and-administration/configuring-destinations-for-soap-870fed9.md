@@ -5,9 +5,7 @@
 A destination for SAP Master Data Integration service is only necessary in two instances:
 
 -   When Business Partner models use SOAP-based integrations.
-
 -   When stated by the respective application integration guide \(for improved Business Data Orchestration compatibility\).
-
 
 The connected systems to SAP Master Data Integration can be on-premise or cloud systems. All of those systems send their data to one consumer destination. For SAP Master Data Integration service to securely access remote connected systems, consumer destinations must be maintained.
 
@@ -23,11 +21,8 @@ The connected systems to SAP Master Data Integration can be on-premise or cloud 
 These are the steps to set up the destination to connect SAP Master Data Integration with Business Partner.
 
 -   Navigate to the subaccount in SAP BTP cockpit.
-
--   Navigate to **Connectivity \> Destinations** .
-
+-   Navigate to **Connectivity \> Destinations**.
 -   Select **Create Destination** and enter the mandatory details as follows:
-
 
 
 <table>
@@ -51,7 +46,7 @@ Name: `<businessSystemId>_BPOUTBOUND` . For example, `<C4CSYSTEMID>_BPOUTBOUND` 
 </td>
 <td valign="top">
 
-The Business System name must be the same as for that particular SAP Master Data Integration service instance.
+The `businessSystemId` should match the business system name that is set when creating the Master Data Integration service instance. For example, S/4HANA Cloud system's own business system name will be used for `businessSystemId`.
 
 </td>
 </tr>
@@ -75,7 +70,7 @@ URL: Service endpoint of connected client
 </td>
 <td valign="top">
 
-To communicate with SAP Master Data Integration, use the endpoint configured in the connected client. 1. Example: For S/4HANA Cloud, open a communication arrangement of type SAP\_COM\_0008 and copy the inbound services URL. 2. Example: For S/4HANA on premise, you need a combination of the host name of the system and "Calculated Access URL" configured in SOAManager. \( `https://<Host_name>:<Https_Port>/Calculated_Access_URL` . To retrieve the `HostName` , execute transaction `smicm` and then Click `Shift + F1` \).
+To communicate with SAP Master Data Integration, use the endpoint configured in the connected client. 1. Example: For S/4HANA Cloud, open a communication arrangement of type SAP\_COM\_0008 and copy the inbound services URL. 2. Example: For S/4HANA on premise, you need a combination of the host name of the system and "Calculated Access URL" configured in SOAManager. \( `https://<Host_name>:<Https_Port>/Calculated_Access_URL`. To retrieve the `HostName`, execute transaction `smicm` and then Click `Shift + F1` \).
 
 </td>
 </tr>
@@ -87,7 +82,7 @@ Authentication: `<Select Authentication Method>`
 </td>
 <td valign="top">
 
-For example: `OAuth2/ Basic/ Client Certificate Authentication` . For details refer the [Configuring Authentication](https://help.sap.com/docs/connectivity/sap-btp-connectivity-cf/http-destinations?locale=en-US#configuring-authentication) section in this help page.
+For example: `OAuth2/ Basic/ Client Certificate Authentication`. For details refer the [Configuring Authentication](https://help.sap.com/docs/connectivity/sap-btp-connectivity-cf/http-destinations?locale=en-US#configuring-authentication) section in this help page.
 
 </td>
 </tr>

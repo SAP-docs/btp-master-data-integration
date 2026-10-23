@@ -2,7 +2,13 @@
 
 # Web Service for Replicating Key Mapping Inbound Data
 
-`KeyMappingBulkReplicateRequest_In` Technical name:
+
+
+<a name="loio12144699a37b42cf89afb2ec5d447a74__section_ekj_sm1_1gc"/>
+
+## Description
+
+Technical name: `KeyMappingBulkReplicateRequest_In` 
 
 This service enables you to receive key mapping of supported business object types in the receiver client from the sender client. It is based on the SOAP protocol.
 

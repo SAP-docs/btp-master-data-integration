@@ -2,7 +2,7 @@
 
 # Support for Multiwriter Scenarios
 
-SAP Master Data Integration service allows applications to write to master data records according to the configured write permissions. For more information, see [Configuring Clients](../initial-setup-and-administration/configuring-writepermissions-8fe4492.md) .
+SAP Master Data Integration service allows applications to write to master data records according to the configured write permissions. For more information, see [Configuring Clients](../initial-setup-and-administration/configuring-permissions-8fe4492.md) .
 
 A scenario where multiple clients have write permissions to the same master data type and there are records created or updated by multiple clients is called a **multiwriter scenario** .
 

@@ -12,22 +12,15 @@ Refer to the [Central Integration Chapter](https://help.sap.com/viewer/634eabb3d
 
 The types of master data that can be replicated between SAP SuccessFactors Employee Central and SAP Master Data Integration include, for example, the following:
 
-The Setup instructions for the below master data are covered in the client-specific central integration chapter.
+The setup instructions for the below master data are covered in the client-specific central integration chapter.
 
 -   Bank
-
 -   Company Code
-
 -   Cost Center
-
 -   Exchange Rate
-
 -   Job Classification
-
 -   Organizational Unit
-
 -   Workforce
-
 
 
 
@@ -39,10 +32,8 @@ Refer to the [Central Integration Chapter](https://help.sap.com/viewer/185f14fbe
 
 The types of master data that can be replicated between SAP SuccessFactors Employee Central and SAP Master Data Integration include, for example, the following:
 
-The Setup instructions for the below master data are covered in the client-specific central integration chapter.
+The setup instructions for the below master data are covered in the client-specific central integration chapter.
 
 -   Cost Center
-
 -   Public Sector Management Data
-
 

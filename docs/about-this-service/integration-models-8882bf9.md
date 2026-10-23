@@ -2,7 +2,7 @@
 
 # Integration Models
 
-Data exchange with SAP Master Data Integration relies on integration models of the SAP One Domain Model. Supported integration models are listed in the following table.
+Data exchange with SAP Master Data Integration relies on integration models of the SAP One Domain Model \(ODM\). Supported integration models are listed in the following table.
 
 
 <table>
@@ -94,6 +94,40 @@ sap.odm.businesspartner.BusinessPartnerRelationship
 <tr>
 <td valign="top">
 
+sap.odm.businesspartner.BusinessPartnerHierarchy
+
+</td>
+<td valign="top">
+
+6.2.0
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+sap.odm.businesspartner.BusinessPartnerHierarchyNode
+
+</td>
+<td valign="top">
+
+6.2.0
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 sap.odm.dpp.DataController
 
 </td>
@@ -162,6 +196,23 @@ sap.odm.finance.ExchangeRate
 <tr>
 <td valign="top">
 
+sap.odm.finance.accounting.ProfitCenter
+
+</td>
+<td valign="top">
+
+9.2.0
+
+</td>
+<td valign="top">
+
+7.0.0
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 sap.odm.finance.accounting.SymbolicGeneralLedgerAccount
 
 </td>
@@ -201,12 +252,12 @@ sap.odm.finance.costobject.CostCenter
 </td>
 <td valign="top">
 
-3.1.0
+3.9.0
 
 </td>
 <td valign="top">
 
-3.0.0, 2.3.0, 2.2.0, 2.1.1, 1.1.0, 1.0.2
+3.7.0, 3.1.0, 3.0.0, 2.3.0, 2.2.0, 2.1.1, 1.1.0, 1.0.2
 
 </td>
 </tr>
@@ -235,12 +286,12 @@ sap.odm.finance.costobject.ProjectControllingObject
 </td>
 <td valign="top">
 
-3.1.0
+3.7.0
 
 </td>
 <td valign="top">
 
-3.0.0, 2.3.0, 2.2.0, 2.1.1, 2.0.0
+3.1.0, 3.0.0, 2.3.0, 2.2.0, 2.1.1, 2.0.0
 
 </td>
 </tr>
@@ -349,6 +400,23 @@ sap.odm.finance.publicsector.Grant
 <tr>
 <td valign="top">
 
+sap.odm.finance.accounting.FixedAsset
+
+</td>
+<td valign="top">
+
+9.1.0
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 sap.odm.orgunit.CompanyCode
 
 </td>
@@ -434,6 +502,23 @@ sap.odm.procurement.orgunit.PurchasingOrganization
 <tr>
 <td valign="top">
 
+sap.odm.procurement.orgunit.PurchasingOrganizationPlantAssignment
+
+</td>
+<td valign="top">
+
+7.0.0
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 sap.odm.product.Product
 
 </td>
@@ -507,12 +592,12 @@ sap.odm.realestate.rentalobject.RealEstateRentableObject
 </td>
 <td valign="top">
 
-7.0.0
+9.1.0
 
 </td>
 <td valign="top">
 
- 
+9.0.0, 7.0.0
 
 </td>
 </tr>
@@ -524,12 +609,12 @@ sap.odm.realestate.rentalobject.RealEstateUsableObject
 </td>
 <td valign="top">
 
-7.0.0
+9.0.0
 
 </td>
 <td valign="top">
 
- 
+8.0.0, 7.0.0
 
 </td>
 </tr>
@@ -541,12 +626,12 @@ sap.odm.realestate.architecture.RealEstateArchitectureObject
 </td>
 <td valign="top">
 
-7.0.0
+9.0.0
 
 </td>
 <td valign="top">
 
- 
+7.0.0
 
 </td>
 </tr>
@@ -558,12 +643,12 @@ sap.odm.workforce.capability.WorkforceCapability
 </td>
 <td valign="top">
 
-5.0.0
+5.2.0
 
 </td>
 <td valign="top">
 
- 
+5.0.0
 
 </td>
 </tr>
@@ -575,12 +660,12 @@ sap.odm.workforce.capability.WorkforceCapabilityCatalog
 </td>
 <td valign="top">
 
-5.0.0
+5.2.0
 
 </td>
 <td valign="top">
 
- 
+5.0.0
 
 </td>
 </tr>
@@ -592,7 +677,24 @@ sap.odm.workforce.capability.WorkforceCapabilityProficiencyScale
 </td>
 <td valign="top">
 
+5.2.0
+
+</td>
+<td valign="top">
+
 5.0.0
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+sap.odm.workforce.capability.WorkforceCapabilityProficiencyScale
+
+</td>
+<td valign="top">
+
+8.0.0
 
 </td>
 <td valign="top">
@@ -638,6 +740,23 @@ sap.odm.workforce.foundation.OrganizationalUnit
 <tr>
 <td valign="top">
 
+sap.odm.workforce.foundation.WorkforceLocation
+
+</td>
+<td valign="top">
+
+3.6.0
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 sap.odm.workforce.WorkforcePerson
 
 </td>
@@ -660,17 +779,17 @@ sap.odm.workforce.WorkforcePerson
 </td>
 <td valign="top">
 
-3.5.0
+3.9.0
 
 </td>
 <td valign="top">
 
-3.4.0, 3.1.0, 3.0.0, 2.3.0, 2.2.0, 2.1.1, 2.0.0
+3.8.0, 3.7.0, 3.6.0, 3.5.0, 3.4.0, 3.1.0, 3.0.0, 2.3.0, 2.2.0, 2.1.1, 2.0.0
 
 </td>
 </tr>
 </table>
 
 > ### Note:  
-> \*Multiversion support between BusinessPartner v3.3.0 and v2.1.1 is restricted. Business Partner instances created or modified from clients in v3.3.0 do not include address independent communication data replicated to clients retrieving Business Partners in v2.1.1.
+> -   For SOAP integrations, ODM version 3.3.0 is used. Address-independent communication data from Business Partner records in version 2.1.1, where the `isIndependent` flag is set to `true` , is mapped to the `addressData` segment in version 3.3.0.
 

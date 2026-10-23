@@ -4,28 +4,31 @@
 
 
 
-<a name="loio25b9501283dc473f862cfc914a6b09b6__section_ujv_ygb_ntb"/>
+<a name="loio25b9501283dc473f862cfc914a6b09b6__context"/>
 
 ## Context
 
-If you encounter an issue with this service, we recommend following the procedure:
+In this section, you can find the information on how to solve issues that you might encounter while using the SAP Master Data Integration service.
 
 
 
-<a name="loio25b9501283dc473f862cfc914a6b09b6__section_djp_1hb_ntb"/>
+<a name="loio25b9501283dc473f862cfc914a6b09b6__procedure"/>
 
 ## Procedure
 
-1.  Check the platform status.
+1.  Check the platform status. Check the availability of the platform at [SAP Trust Center](http://help.sap.com/disclaimer?site=https://www.sap.com/about/trust-center/cloud-service-status.html).
 
-    Check the availability of the platform at [SAP Trust Center](http://help.sap.com/disclaimer?site=https://www.sap.com/about/trust-center/cloud-service-status.html).
+2.  Check the below troubleshooting and FAQs to get advise on typical problems.
 
-2.  Check the troubleshooting scenarios available in the Guided Answers tool.
+    -   [Troubleshooting SAP Master Data Integration](troubleshooting-sap-master-data-integration-2e4a3dd.md)
+    -   [SAP Master Data Integration FAQs](sap-master-data-integration-faqs-6539abf.md)
 
-    See [SAP Master Data Integration Guided Answer](https://ga.support.sap.com/dtp/viewer/index.html#/tree/3219/actions/50322).
+3.  If you need additional help, contact [SAP Support](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/5dd739823b824b539eee47b7860a00be.html).
 
-3.  If you need additional help, contact SAP Support.
 
-    See [Getting Support](https://help.sap.com/viewer/65de2977205c403bbc107264b8eccf4b/Cloud/en-US/5dd739823b824b539eee47b7860a00be.html).
-
+> ### Note:  
+> You can open a support ticket under the respective components-
+> 
+> -   For SAP Master Data Integration - BC-CP-CF-ONEMDS
+> -   For SAP Master Data Orchestration - LOD-MDM-ORC
 

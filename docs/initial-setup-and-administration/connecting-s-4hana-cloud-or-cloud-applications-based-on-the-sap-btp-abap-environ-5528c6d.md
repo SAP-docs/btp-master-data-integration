@@ -17,11 +17,8 @@ In the following it is assumed that you have created a dedicated service instanc
 For more details, refer to
 
 -   [Connecting Applications via Service Instances](connecting-applications-via-service-instances-e01bb46.md) 
-
 -   [Configuring `businessSystemId` ](configuring-businesssystemids-for-client-applications-b99332f.md) 
-
--   [Configuring `writePermissions` ](configuring-writepermissions-8fe4492.md) 
-
+-   [Configuring `writePermissions` ](configuring-permissions-8fe4492.md) 
 
 
 
@@ -35,23 +32,18 @@ For more details, refer to
 
 ## Create a Communication Arrangement \(SAP\_COM\_0659\)
 
-Before you create a Communication Arrangement, go to **SAP BTP Cockpit** , select the respective **Service Instance** , and copy the **Service Binding** for *Basic or mTLS Authentication* .
+Before you create a Communication Arrangement, go to **SAP BTP Cockpit**, select the respective **Service Instance**, and copy the **Service Binding** for *Basic or mTLS Authentication*.
 
 > ### Note:  
-> For *mTLS Client Certificate Authentication* , the service Key is generated with **Certificate** and **Key** information.
+> For *mTLS Client Certificate Authentication*, the service Key is generated with **Certificate** and **Key** information.
 
 Using the service binding, create a Communication Arrangement as follows:
 
 1.  Go to the ABAP system’s launchpad and select the **Communication Arrangement** tile.
-
-2.  Choose **New** . Select communication scenario `SAP_COM_0659` .
-
-3.  Paste the **Service Binding** copied from the **SAP BTP Cockpit** .
-
-4.  Select **Create** .
-
-5.  Open the newly created Communication Arrangement and verify the ***auto-filled* ** details like **Arrangement Name** , **Communication System** , **Outbound Communication** , and **Outbound Services** .
-
+2.  Choose **New**. Select communication scenario `SAP_COM_0659`.
+3.  Paste the **Service Binding** copied from the **SAP BTP Cockpit**.
+4.  Select **Create**.
+5.  Open the newly created Communication Arrangement and verify the ***auto-filled* ** details like **Arrangement Name**, **Communication System**, **Outbound Communication**, and **Outbound Services**.
 
 
 
@@ -70,25 +62,15 @@ Go to the ABAP system’s launchpad and select the **Communication Arrangement**
 Create a Communication Arrangement as follows:
 
 1.  Go to the ABAP system's launchpad and select the **Communication Arrangement** tile.
-
-2.  Choose **New** . Select communication scenario `SAP_COM_0594` , enter any description, and click on **Save** .
-
-3.  Make note of the service URL of service " **MDO: Distribution Administration** " in the **Inbound Services** table, as you will need it later when configuring the SAP BTP destination for Business Data Orchestration.
-
+2.  Choose **New**. Select communication scenario `SAP_COM_0594`, enter any description, and click on **Save**.
+3.  Make note of the service URL of service "**MDO: Distribution Administration**" in the **Inbound Services** table, as you will need it later when configuring the SAP BTP destination for Business Data Orchestration.
 4.  Create the communication system by clicking on the **New** link.
-
-5.  **Communication System** : Check the **Inbound Only** checkbox.
-
-6.  In the table **Users for Inbound Communication** , click the "+" icon.
-
-7.  Create a new user with any name by clicking on **New User** .
-
+5.  **Communication System**: Check the **Inbound Only** checkbox.
+6.  In the table **Users for Inbound Communication**, click the "+" icon.
+7.  Create a new user with any name by clicking on **New User**.
 8.  Enter a password \(long enough\) if required, and create the user. **Note:** Ensure that you copy this password since it is required later while configuring the SAP BTP destination for Business Data Orchestration.
-
 9.  Save the communication system.
-
 10. Save and activate the communication arrangement.
-
 
 
 

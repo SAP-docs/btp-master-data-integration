@@ -30,7 +30,7 @@ Function
 </td>
 <td valign="top">
 
-Provides the mechanism to clients to write their local IDs and the associated context to Master Data integration. This information is then added to the metadata of the information which Master Data Integration distributes.
+Provides clients with a mechanism to write their local IDs and associated context to Master Data Integration. This information is then added to the metadata that Master Data Integration distributes.
 
 </td>
 </tr>
@@ -54,7 +54,12 @@ Allows clients to receive the distributed local IDs and the associated context.
 </td>
 <td valign="top">
 
-Allows for applications to bidirectionally look up for local or global IDs, which are connected to each other.
+Allows applications to look up local or global IDs bidirectionally. These IDs are connected to each other.
+
+> ### Note:  
+> Not all integrations require local identifiers. It is not unexpected for a record to have no local identifiers attached.
+
+
 
 </td>
 </tr>

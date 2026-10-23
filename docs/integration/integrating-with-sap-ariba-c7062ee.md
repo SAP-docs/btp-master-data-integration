@@ -7,21 +7,12 @@ Refer to the [Master Data Integration Chapter](https://help.sap.com/docs/ARIBA_P
 The setup instructions for the below master data are covered in the client-specific central integration chapter.
 
 -   Business Partner—Supplier
-
 -   Company Code
-
 -   Cost Center
-
 -   Exchange Rate
-
 -   Plant
-
 -   Product
-
 -   Product Group
-
 -   Project Controlling Object
-
 -   Purchasing Organization
-
 
